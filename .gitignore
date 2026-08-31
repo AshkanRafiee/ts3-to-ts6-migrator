@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Migration output (never commit databases or produced files)
+tsserver.migrated.sqlitedb
+out.sqlitedb
+*.sqlitedb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
